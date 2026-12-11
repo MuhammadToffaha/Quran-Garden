@@ -2698,6 +2698,7 @@ function updStart(){
 // 🎁 small pop-up once per app start when a new version exists
 var updPopShown=false;
 function updPopup(){
+  return; // silent: updates install in the background when the app is closed
   if(updPopShown||!updAvailable())return;
   updPopShown=true;
   document.getElementById('updPopT').textContent='تحديث جديد '+'1.0.'+UPD.latest+' 🎉';

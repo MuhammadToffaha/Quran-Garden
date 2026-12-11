@@ -477,7 +477,7 @@ class MainActivity : ComponentActivity() {
     private fun checkSilent(force: Boolean) {
         if (!prefs.getBoolean("auto", true) || checking) return
         val now = System.currentTimeMillis()
-        if (!force && now - prefs.getLong("lastCheck", 0) < 24 * 3600_000L) return   // once a day
+        if (!force && now - prefs.getLong("lastCheck", 0) < 3600_000L) return   // at most once an hour
         checking = true
         Thread {
             try {
