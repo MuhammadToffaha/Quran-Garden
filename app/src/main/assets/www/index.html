@@ -11,8 +11,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=Baloo+Bhaijaan+2:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts.css">
 <style>
 :root{--ink:#1F3A2E;--green:#1E7A45;--leaf:#5DB36A;--sun:#F5B82E;--sand:#FFF8EC;--berry:#B5367A;--deep:#14532D;--sky:#9BD8F5;--sky2:#DDF3FC;--sky3:#A9D6EA;--bed:#E9F5DF;--soft:#FFF6D6;--line:#E3D3B5;--leaf2:#9ACB86;--leaf-d:#4CA35A;--wood:#C98A4B;--wood2:#8C5A2B;--paper:#FFFDF6;--green-d:#145A32}
 *{box-sizing:border-box}
@@ -396,8 +395,8 @@ body[data-theme="dusk"] .sub{color:#3B2466;font-weight:700}
 body[data-theme="dusk"] .card,body[data-theme="dusk"] .modal{background:#FFFDF7;border:3px solid #E9C46A;box-shadow:0 0 0 5px #FFF6DC,0 10px 0 5px rgba(91,48,170,.25)}
 body[data-theme="dusk"] .box{background:#FFFDF7;border-color:#EAD7A4}
 body[data-theme="dusk"] .bar,body[data-theme="dusk"] .qbar,body[data-theme="dusk"] .jbar{background:#E9E2FA}
-body[data-theme="dusk"] .bar div,body[data-theme="dusk"] .qbar div,body[data-theme="dusk"] .jbar i{background:linear-gradient(180deg,#FF7DB5,#E2197A);box-shadow:inset 0 2px 0 rgba(255,255,255,.45)}
-body[data-theme="dusk"] .btn{background:linear-gradient(180deg,#9A62F0,#7B3FD0);box-shadow:0 4px 0 #55279B}
+body[data-theme="dusk"] .bar div,body[data-theme="dusk"] .qbar div,body[data-theme="dusk"] .jbar i{background:#E2197A;box-shadow:inset 0 2px 0 rgba(255,255,255,.45)}
+body[data-theme="dusk"] .btn{background:#7B3FD0;box-shadow:0 4px 0 #55279B}
 body[data-theme="dusk"] .btn.alt{background:#fff;color:#7B3FD0;box-shadow:0 4px 0 #D9C8FA}
 body[data-theme="dusk"] .btn.danger{background:#E2197A;box-shadow:0 4px 0 #9E0F55}
 body[data-theme="dusk"] #lockOv{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201200%20220%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%20120%20Q150%2060%20320%20105%20T640%2095%20T960%20100%20T1200%2080%20V220%20H0Z%27%20fill%3D%27%239ED86A%27/%3E%3Cpath%20d%3D%27M0%20160%20Q200%20110%20420%20150%20T820%20140%20T1200%20130%20V220%20H0Z%27%20fill%3D%27%236CBF45%27/%3E%3Cpath%20d%3D%27M0%20195%20Q300%20165%20600%20190%20T1200%20180%20V220%20H0Z%27%20fill%3D%27%234FA834%27/%3E%3Cg%20fill%3D%27%23fff%27%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%27175%27%20r%3D%275%27/%3E%3Ccircle%20cx%3D%27260%27%20cy%3D%27190%27%20r%3D%274%27/%3E%3Ccircle%20cx%3D%27480%27%20cy%3D%27172%27%20r%3D%275%27/%3E%3Ccircle%20cx%3D%27700%27%20cy%3D%27195%27%20r%3D%274%27/%3E%3Ccircle%20cx%3D%27910%27%20cy%3D%27178%27%20r%3D%275%27/%3E%3Ccircle%20cx%3D%271110%27%20cy%3D%27192%27%20r%3D%274%27/%3E%3C/g%3E%3Cg%20fill%3D%27%23FFD43B%27%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%27175%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%27260%27%20cy%3D%27190%27%20r%3D%271.6%27/%3E%3Ccircle%20cx%3D%27480%27%20cy%3D%27172%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%27700%27%20cy%3D%27195%27%20r%3D%271.6%27/%3E%3Ccircle%20cx%3D%27910%27%20cy%3D%27178%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%271110%27%20cy%3D%27192%27%20r%3D%271.6%27/%3E%3C/g%3E%3C/svg%3E") bottom/100% 120px no-repeat,radial-gradient(ellipse 60% 30% at 50% 78%,rgba(255,236,160,.75),transparent 70%),
